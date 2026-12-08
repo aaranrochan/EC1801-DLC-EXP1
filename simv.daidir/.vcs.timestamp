@@ -1,0 +1,109 @@
+0
+24
+-Mamsrun=
+-Masflags=
+-Mcc=gcc
+-Mcfl= -pipe -fPIC -O -I/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/include
+-Mcplusplus=g++
+-Mcrt0=
+-Mcrtn=
+-Mcsrc=
+-Mexternalobj=
+-Mldflags= -rdynamic
+-Mobjects= /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/libvirsim.so /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/liberrorinf.so /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/libsnpsmalloc.so /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/libvfs.so
+-Mout=simv
+-Msaverestoreobj=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/vcs_save_restore_new.o
+-Msyslibs=-ldl
+-Mvcsaceobjs=
+-Mxcflags= -pipe -fPIC -I/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/include
+-Mxllcflags=
+-Xhdlxmropt
+-full64
+-gen_obj
+-picarchive
+/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/bin/vcs1fe
+fun.v
+tb.v
+70
+which_declare=declare -f
+XDG_SESSION_ID=31720
+XDG_RUNTIME_DIR=/run/user/1010
+XDG_DATA_DIRS=/home/learner1/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+WAVEVIEW=/synopsys/tools/CustomCompiler/wv/X-2025.06-SP2-1
+VTE_VERSION=5204
+VMR_MODE_FLAG=64
+VERDI=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/verdi/X-2025.06-SP2-1
+VCS_PYTHON3=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/bin/Python3/bin/python3
+VCS_PATHMAP_PRELOAD_DONE=1
+VCS_MX_HOME_INTERNAL=1
+VCS_MODE_FLAG=64
+VCS_INTERNAL_CONVERTEDLIBS=
+VCS_HOME=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1
+VCS_EXEC_DONE=1
+VCS_DEPTH=0
+VCS_ARG_ADDED_FOR_TMP=1
+VCS_ARCH=linux64
+UNAME=/bin/uname
+TOOL_HOME=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64
+SYNOPSYS_CUSTOM_INSTALL=/synopsys/tools/CustomCompiler/X-2025.06-SP2-1
+SSH_TTY=/dev/pts/14
+SSH_CONNECTION=2404:a800:3e00:2e:d106:4ed:cdd4:f9ab 60575 2403:8600:c090:42:a000::651 22
+SSH_CLIENT=2404:a800:3e00:2e:d106:4ed:cdd4:f9ab 60575 22
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+SNPS_VCS_PYTHON3=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/bin/Python3/bin/python3
+SNPS_VCS_CLANG_PATH=/synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/clang
+SNPS_INTERNAL_VCS_LINUX_OS=linux
+SILVACOVICTOR=/opt/sedatools/updates
+SENTAURUS=/synopsys/tools/TCAD/sentaurus/Y-2026.03/
+SELINUX_USE_CURRENT_RANGE=
+SELINUX_ROLE_REQUESTED=
+SELINUX_LEVEL_REQUESTED=
+SCRNAME=vcs
+SCRIPT_NAME=vcs
+PRIMEWAVE=/synopsys/tools/CustomCompiler/X-2025.06-SP2-1
+PRIMETIME=/synopsys/tools/Primetime/prime/X-2025.06-SP3-1/
+OVA_UUM=0
+MODULES_RUN_QUARANTINE=LD_LIBRARY_PATH LD_PRELOAD
+MODULES_CMD=/usr/share/Modules/libexec/modulecmd.tcl
+MODULESHOME=/usr/share/Modules
+MODULEPATH_modshare=/usr/share/Modules/modulefiles:2:/etc/modulefiles:2:/usr/share/modulefiles:2
+MODULEPATH=/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/usr/share/Modules/modulefiles:/etc/modulefiles:/usr/share/modulefiles
+LOADEDMODULES=
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+LC_ALL=C
+ICV_HOME_DIR=/synopsys/tools/icvalidator/X-2025.06-SP3-6
+ICV=/synopsys/tools/icvalidator/X-2025.06-SP3-6
+ICC2=/synopsys/tools/icc2/X-2025.06-SP2-1/icc2/X-2025.06-SP2
+HSPICE=/synopsys/tools/CustomCompiler/hspice/X-2025.06-SP2-1/hspice
+HISTCONTROL=ignoredups
+GUESTFISH_RESTORE=\e[0m
+GUESTFISH_PS1=\[\e[1;32m\]><fs>\[\e[0;31m\] 
+GUESTFISH_OUTPUT=\e[0m
+GUESTFISH_INIT=\e[1;34m
+GNOME_TERMINAL_SERVICE=:1.21
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/4e32771d_3594_45de_8384_f1e43b50a34c
+GDK_BACKEND=x11
+FUSIONCOMPILER=/synopsys/tools/Fusion_Compiler
+FLEXLM_DIAGNOSTICS=3
+DESIGNCOMPILER=/synopsys/tools/Designcompiler/syn/X-2025.06-SP5-2
+DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-MtrhbjkuON,guid=39a2556422d65d041fdf33b36b17c6ee
+CUSTOMCOMPILER=/synopsys/tools/CustomCompiler/X-2025.06-SP2-1
+COLORTERM=truecolor
+BASH_FUNC_which%%=() {  ( alias;_ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@_}
+BASH_FUNC_switchml%%=() {  typeset swfound=1;_ if [ "${MODULES_USE_COMPAT_VERSION:-0}" = '1' ]; then_ typeset swname='main';_ if [ -e /usr/share/Modules/libexec/modulecmd.tcl ]; then_ typeset swfound=0;_ unset MODULES_USE_COMPAT_VERSION;_ fi;_ else_ typeset swname='compatibility';_ if [ -e /usr/share/Modules/libexec/modulecmd-compat ]; then_ typeset swfound=0;_ MODULES_USE_COMPAT_VERSION=1;_ export MODULES_USE_COMPAT_VERSION;_ fi;_ fi;_ if [ $swfound -eq 0 ]; then_ echo "Switching to Modules $swname version";_ source /usr/share/Modules/init/bash;_ else_ echo "Cannot switch to Modules $swname version, command not found";_ return 1;_ fi_}
+BASH_FUNC_scl%%=() {  if [ "$1" = "load" -o "$1" = "unload" ]; then_ eval "module $@";_ else_ /usr/bin/scl "$@";_ fi_}
+BASH_FUNC_module%%=() {  _module_raw "$@" 2>&1_}
+BASH_FUNC_ml%%=() {  module ml "$@"_}
+BASH_FUNC__module_raw%%=() {  unset _mlshdbg;_ if [ "${MODULES_SILENT_SHELL_DEBUG:-0}" = '1' ]; then_ case "$-" in _ *v*x*)_ set +vx;_ _mlshdbg='vx'_ ;;_ *v*)_ set +v;_ _mlshdbg='v'_ ;;_ *x*)_ set +x;_ _mlshdbg='x'_ ;;_ *)_ _mlshdbg=''_ ;;_ esac;_ fi;_ unset _mlre _mlIFS;_ if [ -n "${IFS+x}" ]; then_ _mlIFS=$IFS;_ fi;_ IFS=' ';_ for _mlv in ${MODULES_RUN_QUARANTINE:-};_ do_ if [ "${_mlv}" = "${_mlv##*[!A-Za-z0-9_]}" -a "${_mlv}" = "${_mlv#[0-9]}" ]; then_ if [ -n "`eval 'echo ${'$_mlv'+x}'`" ]; then_ _mlre="${_mlre:-}${_mlv}_modquar='`eval 'echo ${'$_mlv'}'`' ";_ fi;_ _mlrv="MODULES_RUNENV_${_mlv}";_ _mlre="${_mlre:-}${_mlv}='`eval 'echo ${'$_mlrv':-}'`' ";_ fi;_ done;_ if [ -n "${_mlre:-}" ]; then_ eval `eval ${_mlre} /usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash '"$@"'`;_ else_ eval `/usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash "$@"`;_ fi;_ _mlstatus=$?;_ if [ -n "${_mlIFS+x}" ]; then_ IFS=$_mlIFS;_ else_ unset IFS;_ fi;_ unset _mlre _mlv _mlrv _mlIFS;_ if [ -n "${_mlshdbg:-}" ]; then_ set -$_mlshdbg;_ fi;_ unset _mlshdbg;_ return $_mlstatus_}
+0
+0
+2
+1796720671 tb.v
+1796720627 fun.v
+4
+1769749013 /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/libvirsim.so
+1769746953 /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/liberrorinf.so
+1769746951 /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/libsnpsmalloc.so
+1769746940 /synopsys/tools/vcs/vcs/X-2025.06-SP2-1/vcs/X-2025.06-SP2-1/linux64/lib/libvfs.so
+1796721401 simv.daidir
+-1 partitionlib
